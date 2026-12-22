@@ -1,20 +1,21 @@
 # TypeScript API Starter
 
-Enterprise-grade TypeScript API template with Fastify, Prisma, and best practices.
+A sketch of a TypeScript API built with Fastify, Prisma, and Zod.
+
+> **Archived and incomplete. Do not deploy this.** The JWT plugin is never registered, so the project does not compile. The user routes, including delete, have no authentication. There are no tests.
 
 ## Features
 
 - **Fastify** - High-performance web framework
-- **TypeScript** - Strict type checking, no `any`
+- **TypeScript** - Strict mode
 - **Prisma ORM** - Type-safe database access with PostgreSQL
-- **Authentication** - JWT-based auth with bcrypt password hashing
+- **Password hashing** - bcrypt (token signing is unfinished)
 - **Validation** - Zod schemas for request validation
 - **Error Handling** - Global error handler with typed errors
 - **Rate Limiting** - Built-in rate limiting middleware
 - **Health Checks** - Liveness, readiness, and detailed health endpoints
 - **Logging** - Structured logging with Pino
-- **Docker** - Multi-stage Dockerfile for production
-- **CI/CD** - GitHub Actions workflow
+- **Docker** - Multi-stage Dockerfile
 
 ## Project Structure
 
@@ -108,16 +109,6 @@ docker run -p 3000:3000 \
   -e DATABASE_URL=postgresql://... \
   -e JWT_SECRET=... \
   typescript-api-starter
-```
-
-## Testing
-
-```bash
-# Run tests
-npm test
-
-# Run tests with coverage
-npm run test:coverage
 ```
 
 ## License
